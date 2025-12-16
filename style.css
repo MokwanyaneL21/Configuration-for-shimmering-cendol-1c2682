@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,300&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+section h1{
+    font-size: 3.125rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+.banner-container h2 {
+    font-size: 1.625rem;
+    font-weight: 400;
+    margin: 1rem 0;
+}
+
+.banner-container h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    padding-bottom: 20px;
+}
+/*banner wrap section*/
+.banner-wrap {
+    background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/73334647-ad51-42a9-b07b-93298cc2a8e1/2b0fca4f-c15c-4622-9efc-572c4a408c30/IN-en-20230605-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    border-bottom: 10px solid #222222;
+    position: relative;
+    z-index: 1;
+}
+
+.overlay{
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    opacity:60%;
+}
+
+nav {
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    height: 45px;
+    margin: 0px 45px;
+    padding-top: 45px;
+}
+
+nav > svg{
+    height: 40px;
+    width: 148px;
+    
+}
+
+nav > a {
+    padding: 7px 17px;
+    color: white;
+    background: red;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.banner-container {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100% - 45px);
+    text-align:center;
+}
+
+.get-started{ 
+    height: 60px;
+    display:flex;
+    gap: 10px;
+    justify-content: center;
+    
+}
+.get-started input {
+    height: 60px;
+    width: 450px;
+    padding-left: 10px;
+}
+
+.get-started button {
+    background-color: red;
+    color: white;
+    height: 100%;
+    font-size: 1.625rem;
+    border: none;
+    min-height: 60px;
+    padding: 0 26px;
+    border-left: 1px solid black;
+    border-radius: 5px;
+}
+
+
+.info-container{
+    background: black;
+    color: white;
+    display: flex;
+    padding: 70px 45px;
+}
+
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.tv-container{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tv-container img{
+    z-index: 1;
+}
+
+.tv-container video{
+    position: absolute;
+}
+
+#trending-now {
+    background-color: #141414;
+}
+
+#trending-now h2{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 0 148px;
+    background-color: black;
+    padding-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+#trending-now .content {
+    background-color: black;
+    background-size: cover;
+    display: flex;
+    padding: 0 148px;
+    gap: 30px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+#trending-now .content::-webkit-scrollbar {
+    display: none;
+}
+
+scroll-arrow .button{
+    position: absolute;
+    height: 100%;
+    border: none;
+    display: flex;
+    -webkit-box-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    justify-content: center;
+    z-index: 3;
+    background: rgb(0, 0, 0);
+    right: 0px;
+    padding-left: 0.75rem;
+    transition: transform 400ms ease-in-out;
+}
+
+
+
+#box1{
+    background: url(assets/box1.jpeg) no-repeat center;
+}
+
+#box2{
+    background: url(assets/box2.jpeg) no-repeat center;
+}
+
+#box3{
+    background: url(assets/box3.jpeg) no-repeat center;
+}
+
+#box4{ 
+    background: url(assets/box4.jpeg) no-repeat center;
+}
+
+#box5{
+    background: url(assets/box5.jpeg) no-repeat center;
+}
+
+#box6{
+    background: url(assets/box6.jpeg) no-repeat center;
+}
+
+#box7{
+    background: url(assets/box7.jpeg) no-repeat center;
+}
+
+
+.card { 
+    background: cover;
+    min-width: 200px;
+    height: 300px;
+    border-radius: 4px;
+    color: black;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.card span{
+    color: black;
+    height: 1em;
+    font-size: 6.5rem;
+    -webkit-text-stroke: 1px white;
+    position: relative;
+    top: 160px;
+    right: 20px;
+    font-weight: 700;
+    
+}
+
+.faq {
+    background-color: black; ;
+    padding: 0 148px;
+}
+
+.faq h2 {
+    font-size: 1.5rem;
+    background: none;
+    color: white;
+    font-weight: 500;
+    padding: 20px 10px;
+    
+}
+
+details summary {
+    padding: 24px 24px;
+    margin: 10px;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 200;
+    width: 100%;
+    background: rgb(45 45 45);
+    border: none;
+    cursor: pointer;
+    justify-content: space-between;
+    align-items: center;
+}
+
+summary {
+    width: 968px;
+    height: 84px;
+}
+
+details p {
+    color: white;
+    padding: 0 24px;
+    margin: 10px;
+    font-size: 1.5rem;
+    font-weight: 200;
+    width: 100%;
+    background: rgb(45 45 45);
+    cursor: pointer;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*Footer styles*/
+.footer{
+    background-color: black;
+    padding: 70px 45px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.footer h3{
+    color:white;
+    font-size: 1.2rem;
+    font-weight: 400;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.footer-items{
+    margin: 0 47.5px;
+    padding: 70px 45px;
+}
+
+.footer-top{
+    margin-bottom: 30px;
+}
+
+.footer ul li, .questions-title{
+    color: #757575;
+}
+
+footer-links li{
+    font-size: 13px;
+    line-height: 2;
+}
+
+.footer ul li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.questions-title:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-links{
+    list-style-type: none;
+    columns: 4;
+    padding: 0;
+}
+
+.language {
+    height: 53px;
+    width: 142px;
+    color: #999999;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: 1px solid #999999;
+    padding: 0 10px;
+    margin-top: 30px;
+    border-radius: 3px;
+}
+
+.language select{
+    padding: 10px;
+    width: 100%;
+    margin-left: 10px;
+    border: none;
+    appearance: none;
+    background: black;
+    color: #999999;
+    background: url;  
+}
+

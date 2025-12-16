@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Open Editors"
+		},
+		{
+			"path": "../../Zaio tesla"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Zaio tesla"
+	}
+}
